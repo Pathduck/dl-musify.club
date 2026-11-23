@@ -57,6 +57,7 @@ const argv = parseArgs(process.argv.slice(2), {
 
 // Validate/process command-line arguments
 function processArgs(argv) {
+  if (!argv._?.length) usage(0);
   if (argv.help) usage(0);
   if (typeof argv.sim !== 'number') usage(1);
 
