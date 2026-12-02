@@ -177,11 +177,11 @@ async function getLinksAndTags(html, domain) {
       albumTitle,
       trackNo,
       trackArtist: $(element)
-        .find('.tracklist__artist a:first-of-type')
+        .find('.tracklist__artist>a:first-of-type')
         .text()
         .trim(),
       trackTitle: $(element)
-        .find('.tracklist__title a')
+        .find('.tracklist__title>a')
         .text()
         .trim()
     });
